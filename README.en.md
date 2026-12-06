@@ -6,16 +6,16 @@ A local live caption tool for system audio or microphone speech, with floating c
 
 ## Download
 
-Current release: [0.1.33 public preview](https://github.com/occat666/occat-live-caption-download/releases/tag/v0.1.33). Choose either Windows package, or the Mac package for the appropriate processor.
+Windows x64 users can download the [0.1.34 public preview](https://github.com/occat666/occat-live-caption-download/releases/tag/v0.1.34) as an installer or a portable ZIP. macOS updates are paused. The [0.1.33 preview](https://github.com/occat666/occat-live-caption-download/releases/tag/v0.1.33) is available for Apple silicon and Intel.
 
 | Edition | Download |
 | --- | --- |
-| Windows installer | [OCCAT-Live-Caption-0.1.33-windows-x64-setup.exe](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCAT-Live-Caption-0.1.33-windows-x64-setup.exe) |
-| Windows portable | [OCCAT-Live-Caption-0.1.33-windows-x64-portable.zip](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCAT-Live-Caption-0.1.33-windows-x64-portable.zip) |
+| Windows installer | [Maomao-Local-Live-Captions-0.1.34-windows-x64-setup.exe](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/Maomao-Local-Live-Captions-0.1.34-windows-x64-setup.exe) |
+| Windows portable | [Maomao-Local-Live-Captions-0.1.34-windows-x64-portable.zip](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/Maomao-Local-Live-Captions-0.1.34-windows-x64-portable.zip) |
 | Mac · Apple silicon | [OCCATLiveCaption-0.1.33-macOS-arm64.dmg](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCATLiveCaption-0.1.33-macOS-arm64.dmg) |
 | Mac · Intel | [OCCATLiveCaption-0.1.33-macOS-x86_64.dmg](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCATLiveCaption-0.1.33-macOS-x86_64.dmg) |
 
-[Windows SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/SHA256SUMS.txt) · [macOS SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/SHA256SUMS-macOS.txt) · [Releases](https://github.com/occat666/occat-live-caption-download/releases)
+[Windows SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/SHA256SUMS.txt) · [macOS SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/SHA256SUMS-macOS.txt) · [Releases](https://github.com/occat666/occat-live-caption-download/releases)
 
 ## Interface example
 
@@ -27,14 +27,21 @@ Current release: [0.1.33 public preview](https://github.com/occat666/occat-live-
 
 - Floating captions or a live transcript with scrollback and copying.
 - Chinese (Simplified/Traditional), English, Japanese, and Korean output and translation in either direction. Recognition languages depend on the selected model.
+- Windows 0.1.34 adds Spanish as an interface language and a subtitle translation target. Browse caption history by recording session.
 - Separate fonts, colors, outlines, shadows, and backgrounds for original and translated text.
 - Recognition and translation run locally. Model downloads and update checks use the network; fully cached models work offline.
 
 ## Getting started
 
-1. On Windows, run the installer or fully extract the portable ZIP and open `OCCATLiveCaption.exe`. On Mac, drag the app from the DMG into Applications.
+1. On Windows, run the installer or fully extract the portable ZIP and open `MaomaoLocalLiveCaptions.exe`. For the Windows portable ZIP, choose a short extraction path such as `C:\Apps`. On Mac, drag the app from the DMG into Applications.
 2. Select the active audio device or microphone and download a recognition model. The default Whisper large-v3-turbo is about 1.6 GB; other models are available.
 3. For translation, download or import an M2M100 model, choose the target language, and enable translation.
+
+### Choosing a Windows recognition model
+
+- For Chinese lectures, accents, or specialist terms, try Fun-ASR-Nano (CPU).
+- For Chinese live captions that keep up with speech, try Paraformer (CPU).
+- For multilingual content or Spanish, start with the default Whisper large-v3-turbo.
 
 **Windows:** Windows 10/11 x64 and Visual C++ x64 Runtime 14.44.35211 or newer are required. The installer checks the runtime and guides installation.
 

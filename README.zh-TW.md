@@ -6,16 +6,16 @@
 
 ## 下載
 
-目前版本為 [0.1.33 公開測試版](https://github.com/occat666/occat-live-caption-download/releases/tag/v0.1.33)。Windows 安裝版與免安裝版擇一下載；Mac 依晶片類型選擇。
+Windows x64 可下載 [0.1.34 公開測試版](https://github.com/occat666/occat-live-caption-download/releases/tag/v0.1.34)，安裝版與免安裝版擇一即可。macOS 暫停更新，Apple 晶片與 Intel 機型皆可下載 [0.1.33](https://github.com/occat666/occat-live-caption-download/releases/tag/v0.1.33)。
 
 | 版本 | 下載檔案 |
 | --- | --- |
-| Windows 安裝版 | [OCCAT-Live-Caption-0.1.33-windows-x64-setup.exe](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCAT-Live-Caption-0.1.33-windows-x64-setup.exe) |
-| Windows 免安裝版 | [OCCAT-Live-Caption-0.1.33-windows-x64-portable.zip](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCAT-Live-Caption-0.1.33-windows-x64-portable.zip) |
+| Windows 安裝版 | [Maomao-Local-Live-Captions-0.1.34-windows-x64-setup.exe](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/Maomao-Local-Live-Captions-0.1.34-windows-x64-setup.exe) |
+| Windows 免安裝版 | [Maomao-Local-Live-Captions-0.1.34-windows-x64-portable.zip](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/Maomao-Local-Live-Captions-0.1.34-windows-x64-portable.zip) |
 | Mac · Apple 晶片 | [OCCATLiveCaption-0.1.33-macOS-arm64.dmg](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCATLiveCaption-0.1.33-macOS-arm64.dmg) |
 | Mac · Intel | [OCCATLiveCaption-0.1.33-macOS-x86_64.dmg](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCATLiveCaption-0.1.33-macOS-x86_64.dmg) |
 
-[Windows SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/SHA256SUMS.txt) · [macOS SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/SHA256SUMS-macOS.txt) · [Releases](https://github.com/occat666/occat-live-caption-download/releases)
+[Windows SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/SHA256SUMS.txt) · [macOS SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/SHA256SUMS-macOS.txt) · [Releases](https://github.com/occat666/occat-live-caption-download/releases)
 
 ## 介面範例
 
@@ -27,14 +27,21 @@
 
 - 懸浮字幕與即時記錄兩種模式，可回看及複製字幕歷史。
 - 支援中文（簡體／繁體）、英語、日語、韓語的辨識顯示與互相翻譯；可用辨識語言取決於所選模型。
+- Windows 0.1.34 新增西班牙語介面及字幕翻譯目標，可依錄製場次查看字幕紀錄。
 - 原文與譯文的字型、顏色、描邊、陰影和背景可分別調整。
 - 辨識與翻譯在本機執行；模型下載與檢查更新需要連線，完整快取模型後可離線使用。
 
 ## 開始使用
 
-1. Windows 執行安裝程式，或完整解壓免安裝包後執行 `OCCATLiveCaption.exe`；Mac 將 DMG 中的應用程式拖入「應用程式」。
+1. Windows 執行安裝程式，或完整解壓免安裝包後執行 `MaomaoLocalLiveCaptions.exe`。Windows 免安裝版建議解壓縮到路徑較短的資料夾，例如 `C:\Apps`。Mac 將 DMG 中的應用程式拖入「應用程式」。
 2. 選擇實際播放聲音的裝置或麥克風，下載辨識模型。預設 Whisper large-v3-turbo 約 1.6 GB，亦可按需選擇其他模型。
 3. 需要翻譯時，下載或匯入 M2M100 翻譯模型，選擇目標語言，再開啟翻譯。
+
+### 依用途選擇 Windows 辨識模型
+
+- 中文課程、口音及專有名詞可試用 Fun-ASR-Nano（CPU）。
+- 中文直播需要字幕快速跟上語音時，可試用 Paraformer（CPU）。
+- 多語內容或西班牙語可先選用預設的 Whisper large-v3-turbo。
 
 **Windows:** 支援 Windows 10/11 x64，需要 Visual C++ x64 執行階段 14.44.35211 或更新版本；安裝程式會檢查並引導安裝。
 

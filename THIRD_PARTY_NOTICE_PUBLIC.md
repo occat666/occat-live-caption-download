@@ -18,15 +18,17 @@ Microsoft Visual C++ x64 Redistributable is obtained directly from Microsoft and
 
 This release uses one installer with Simplified Chinese, Traditional Chinese, English, Japanese and Korean UI. The Qt 6.11.2 corresponding-source archive includes qttranslations sources for the bundled Chinese/Japanese/Korean translation resources; the Traditional Chinese page copy ships with the application itself. Traditional Chinese, Japanese and Korean setup use the reviewed original English component terms.
 
-The Windows release provides HarmonyOS Sans, MiSans, Source Han Sans and Source Han Serif with 30 original weight files, plus the original Japanese and Korean regional Source Han Sans variable files under SIL Open Font License 1.1. Their original font licenses are included under _internal/bundled_assets/ in the notice archive and application. Other fonts are downloaded and imported by the user.
+The Windows release provides HarmonyOS Sans, MiSans, Source Han Sans and Source Han Serif with 16 static font files (four weights per family), plus the original Japanese and Korean regional Source Han Sans variable files under SIL Open Font License 1.1. Their original font licenses are included under _internal/bundled_assets/ in the notice archive and application. Other fonts are downloaded and imported by the user.
 
 This release draws navigation and window-control glyphs from the unmodified official Feather v4.29.0 SVG set. The 13 original SVG files, their source manifest and SHA-256 values, and the original MIT license are included under _internal/licenses/feather/ in the notice archive and the installed application. Feather icons are rendered as Qt vector paths at runtime; no network icon loading or additional icon runtime is added.
 
 The card and live-transcript texture is procedurally drawn by the project as seamless horizontal lines, without grain or scratches; no game screenshots or external texture images are shipped. Historical pattern.css source and attribution remain bundled under `licenses/pattern-css/` for the earlier small-dot implementation; its upstream README and package metadata declare MIT, and the preserved notice records the absence of a separate upstream LICENSE file. No CSS runtime is added.
 
-The installer does not bundle an ASR model by default. New users download and verify Whisper large-v3-turbo on first use; the other eight recognition models are optional. Downloaded models retain their own model licenses and notices. Upgrades preserve existing model selections and cached files. / 安装包默认不附带识别模型；新用户首次使用下载并校验 Whisper large-v3-turbo，其他八个识别模型按需下载。下载模型保留各自许可与通知，升级保留已有选择与缓存。
+Windows 0.1.34 downloads and verifies the default Whisper large-v3-turbo model on first use. Qwen3-ASR-0.6B INT8 is an optional download. SenseVoiceSmall INT8 requires a local import. Model weights are distributed under their own licenses. Upgrades preserve existing model selections and caches.
 
-## macOS preview components
+Windows 0.1.34 首次使用时下载并校验默认的 Whisper large-v3-turbo。Qwen3-ASR-0.6B INT8 可按需下载，SenseVoiceSmall INT8 仅支持本地导入。模型权重遵循各自的许可。升级保留已有模型选择和缓存。
+
+## macOS 0.1.33 preview components
 
 These Mac materials apply to the native preview version identified by the same-release links below. See the project README and release notes for its completed build and verification scope. Apple Silicon and Intel use their matching corresponding-source assets. The application source repository remains private.
 

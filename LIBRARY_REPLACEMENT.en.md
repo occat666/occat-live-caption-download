@@ -1,12 +1,12 @@
 # Modifying and replacing Qt, FFmpeg and PyAV libraries
 
-Scope: the Windows binary artifacts for this Maomao Local Live Captions release. This guide lists the actual resources and paths; original component licenses remain applicable. Mac previews use their matching Release sources and the replacement guide inside the app. See the project README for the current version and validation scope.
+Scope: the Windows binary artifacts for this Maomao Local Live Captions release. This guide lists the actual resources and paths; original component licenses remain applicable. The macOS previews use the [v0.1.33 Release](https://github.com/occat666/occat-live-caption-download/releases/tag/v0.1.33) sources and the replacement guide inside the app. See the project README for the current version and validation scope.
 
 This distribution uses replaceable shared libraries. Qt is distributed under LGPLv3; the rebuilt FFmpeg in these artifacts uses LGPL-2.1-or-later. The project's MIT license and identified Intel/NVIDIA component terms do not restrict the applicable rights to modify or replace these open-source libraries, or perform reverse engineering necessary to debug such modifications. The application's own source repository remains Private. Access to that Private source is not a prerequisite for replacing installed shared libraries. The Public repository is a software download repository, not a claim that all application source has been published.
 
 Download `CorrespondingSources-Qt-6.11.2.zip` and `CorrespondingSources-FFmpeg-PyAV.zip` from the same Release. They include the exact library versions, original notices, build materials and the existing DLL filename map. An upstream homepage or a different source version is not a substitute.
 
-The installed license locations are `_internal/licenses/qt/upstream/`, `_internal/licenses/ffmpeg-8.1.3/` and `_internal/licenses/pyav-18.1.0/`. This corrects the omitted `_internal/` prefix in the installed `docs/QT_RUNTIME_REPLACEMENT.md`. The old statement in `docs/RELEASE_0.1.0_RC.md` about supplying the application source with the installer does not describe this Public download channel: the third-party corresponding sources and shared-library replacement materials are public; the application's own source remains Private.
+The installed license locations are `_internal/licenses/qt/upstream/`, `_internal/licenses/ffmpeg-8.1.3/` and `_internal/licenses/pyav-18.1.0/`. The installed `docs/QT_RUNTIME_REPLACEMENT.md` includes the `_internal/` prefix. The public download channel provides the third-party corresponding sources and shared-library replacement materials.
 
 ## Qt
 
