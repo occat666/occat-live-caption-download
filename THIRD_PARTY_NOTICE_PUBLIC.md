@@ -24,9 +24,9 @@ This release draws navigation and window-control glyphs from the unmodified offi
 
 The card and live-transcript texture is procedurally drawn by the project as seamless horizontal lines, without grain or scratches; no game screenshots or external texture images are shipped. Historical pattern.css source and attribution remain bundled under `licenses/pattern-css/` for the earlier small-dot implementation; its upstream README and package metadata declare MIT, and the preserved notice records the absence of a separate upstream LICENSE file. No CSS runtime is added.
 
-Windows 0.1.34 downloads and verifies the default Whisper large-v3-turbo model on first use. Qwen3-ASR-0.6B INT8 is an optional download. SenseVoiceSmall INT8 requires a local import. Model weights are distributed under their own licenses. Upgrades preserve existing model selections and caches.
+Windows 0.1.35 downloads and verifies the default Whisper large-v3-turbo model on first use. Qwen3-ASR-0.6B INT8 is an optional download for primary speech recognition. SenseVoiceSmall INT8 requires a local import. Model weights are distributed under their own licenses. Upgrades preserve existing model selections and caches.
 
-Windows 0.1.34 首次使用时下载并校验默认的 Whisper large-v3-turbo。Qwen3-ASR-0.6B INT8 可按需下载，SenseVoiceSmall INT8 仅支持本地导入。模型权重遵循各自的许可。升级保留已有模型选择和缓存。
+Windows 0.1.35 首次使用时下载并校验默认的 Whisper large-v3-turbo。Qwen3-ASR-0.6B INT8 可按需下载并用作主识别模型，SenseVoiceSmall INT8 仅支持本地导入。模型权重遵循各自的许可。升级保留已有模型选择和缓存。
 
 ## macOS 0.1.33 preview components
 

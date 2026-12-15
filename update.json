@@ -1,41 +1,41 @@
 {
   "schema_version": 1,
   "release": {
-    "tag_name": "v0.1.34",
+    "tag_name": "v0.1.35",
     "draft": false,
     "prerelease": true,
     "assets": [
       {
-        "name": "OCCAT-Live-Caption-0.1.34-windows-x64-setup.exe",
+        "name": "OCCAT-Live-Caption-0.1.35-windows-x64-setup.exe",
         "state": "uploaded",
-        "size": 236859741,
-        "digest": "sha256:3dbf29908ec1c753fdcf349d8c5c7f854113e1c4440c96551e163e3e6fa29a3e",
-        "browser_download_url": "https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/OCCAT-Live-Caption-0.1.34-windows-x64-setup.exe"
+        "size": 236890375,
+        "digest": "sha256:0c9690c104e563df30ade3bb458747675190c2edb886bd952998b27f6e71ac23",
+        "browser_download_url": "https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.35/OCCAT-Live-Caption-0.1.35-windows-x64-setup.exe"
       },
       {
         "name": "SHA256SUMS.txt",
         "state": "uploaded",
         "size": 1162,
-        "digest": "sha256:703df848462b72f3d963a04a49dacc7c899a9b4134ba14f0db4d769b92d6cfa8",
-        "browser_download_url": "https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/SHA256SUMS.txt"
+        "digest": "sha256:01e819d0f1f6c4fcbb83669d198f37b95ba8097af346096629bcffca7ea2c08d",
+        "browser_download_url": "https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.35/SHA256SUMS.txt"
       }
     ],
-    "body": "# 猫猫本地实时字幕 0.1.34 · Windows 公开测试版\n\n[Windows x64 安装版](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/Maomao-Local-Live-Captions-0.1.34-windows-x64-setup.exe) · [Windows x64 免安装版](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/Maomao-Local-Live-Captions-0.1.34-windows-x64-portable.zip) · [SHA-256 校验和](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/SHA256SUMS.txt)\n\n- 界面增加西班牙语，底部可切换六种语言。下拉菜单留出了行间距，切换语言时按钮和菜单保持在同一位置。\n- 支持把字幕译成西班牙语。模型管理按用途排列，可导入本地 SenseVoiceSmall INT8，或按需下载 Qwen3-ASR-0.6B INT8。开启句末校对后，可在历史记录中对照首遍原文和校对结果。\n- 字幕历史按录制场次查看。可单独保存和应用原文、译文样式及字幕位置，各页面主题都可使用。自定义页面提供「清除所有设置恢复默认设置并重启」，点击后需确认。\n- Windows 安装版和免安装版采用 Maomao 文件名，免安装版完整解压后打开 `MaomaoLocalLiveCaptions.exe`。软件内更新继续兼容 0.1.33，升级沿用已有用户配置与模型缓存。\n\nmacOS 暂停更新，可继续下载 0.1.33 的 [Apple 芯片版](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCATLiveCaption-0.1.33-macOS-arm64.dmg)、[Intel 版](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCATLiveCaption-0.1.33-macOS-x86_64.dmg)和[校验和](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/SHA256SUMS-macOS.txt)。\n"
+    "body": "# 猫猫本地实时字幕 0.1.35 · Windows 公开测试版\n\n[Windows x64 安装版](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.35/Maomao-Local-Live-Captions-0.1.35-windows-x64-setup.exe) · [Windows x64 免安装版](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.35/Maomao-Local-Live-Captions-0.1.35-windows-x64-portable.zip) · [SHA-256 校验和](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.35/SHA256SUMS.txt)\n\n## 本版更新\n\n- 新增精简布局，识别语言、翻译开关和模型管理更容易找到。设置项统一为文字在左、开关在右，输入电平和滑杆跟随主题色。修复下拉菜单错位、闪边和点击后残留边框的问题。\n- 「字幕外观 → 文字 → 字幕字形」覆盖识别菜单的 30 种语言。中文简繁分列，缺字时自动尝试本机其他字体，切换字形不改变识别语言和翻译目标。\n- 针对静音、背景声中偶尔闪现的无关片头或频道字幕增加检查。修复了测试中持续纯音被识别成 “Thank you.” 的问题。撤回错误预览时保留其他片段，减少迟到的译文再次显示错误内容的情况。\n- 改进暂停时的尾句处理和保存失败后的重试。历史字幕支持搜索、提取重点和导出带时间信息的记录。\n- 移除句末校对和二次复听，旧记录中的校对稿仍可查看。Qwen3-ASR 仍可单独用作识别模型。\n\n## 下载与升级\n\nWindows 10/11 x64 用户可使用上方安装版，也可以完整解压免安装包后运行 `MaomaoLocalLiveCaptions.exe`。两个同版本的安装器内容相同，`OCCAT` 文件名供旧版软件内更新使用，手动下载只选一份即可。首次使用默认识别模型需联网下载。\n\n本版为公开测试版。安装与升级检查在开发机的隔离目录完成，尚未在全新 Windows 虚拟机上复核。第三方组件的最终许可与对应源码审查仍在进行，相关材料见本页附件。\n\nmacOS 暂停更新，可继续下载 0.1.33 的 [Apple 芯片版](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCATLiveCaption-0.1.33-macOS-arm64.dmg)、[Intel 版](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCATLiveCaption-0.1.33-macOS-x86_64.dmg)和[校验和](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/SHA256SUMS-macOS.txt)。\n"
   },
   "signed_update": {
     "signature": {
       "name": "UPDATE-SIGNATURE.json",
       "state": "uploaded",
       "size": 1057,
-      "digest": "sha256:bea64a440887dc5fee579dbeaa1bcf2b1c8e55def9e78aa858f7952ffe7c64b0",
-      "browser_download_url": "https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/UPDATE-SIGNATURE.json"
+      "digest": "sha256:b204c197095a1b92fe4a0645867957c64d2c2e973bc8acbc80adbc6010c11290",
+      "browser_download_url": "https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.35/UPDATE-SIGNATURE.json"
     },
     "terms": {
       "name": "UPDATE-LICENSES.txt",
       "state": "uploaded",
       "size": 207104,
       "digest": "sha256:41815150f5861f646b539d2a040202413177f8fb9a4be559a6b0e30a74f8eb8f",
-      "browser_download_url": "https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/UPDATE-LICENSES.txt"
+      "browser_download_url": "https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.35/UPDATE-LICENSES.txt"
     }
   }
 }

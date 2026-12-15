@@ -6,16 +6,16 @@
 
 ## ダウンロード
 
-Windows x64 向けの[公開テスト版 0.1.34](https://github.com/occat666/occat-live-caption-download/releases/tag/v0.1.34)は、インストーラーとポータブル ZIP から選べます。macOS 版は更新を休止しています。Apple シリコンと Intel 向けには [0.1.33](https://github.com/occat666/occat-live-caption-download/releases/tag/v0.1.33) をご利用ください。
+Windows x64 向けの[公開テスト版 0.1.35](https://github.com/occat666/occat-live-caption-download/releases/tag/v0.1.35)は、インストーラーとポータブル ZIP から選べます。macOS 版は更新を休止しています。Apple シリコンと Intel 向けには [0.1.33](https://github.com/occat666/occat-live-caption-download/releases/tag/v0.1.33) をご利用ください。
 
 | 種類 | ファイル |
 | --- | --- |
-| Windows インストーラー | [Maomao-Local-Live-Captions-0.1.34-windows-x64-setup.exe](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/Maomao-Local-Live-Captions-0.1.34-windows-x64-setup.exe) |
-| Windows ポータブル版 | [Maomao-Local-Live-Captions-0.1.34-windows-x64-portable.zip](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/Maomao-Local-Live-Captions-0.1.34-windows-x64-portable.zip) |
+| Windows インストーラー | [Maomao-Local-Live-Captions-0.1.35-windows-x64-setup.exe](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.35/Maomao-Local-Live-Captions-0.1.35-windows-x64-setup.exe) |
+| Windows ポータブル版 | [Maomao-Local-Live-Captions-0.1.35-windows-x64-portable.zip](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.35/Maomao-Local-Live-Captions-0.1.35-windows-x64-portable.zip) |
 | Mac · Apple シリコン | [OCCATLiveCaption-0.1.33-macOS-arm64.dmg](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCATLiveCaption-0.1.33-macOS-arm64.dmg) |
 | Mac · Intel | [OCCATLiveCaption-0.1.33-macOS-x86_64.dmg](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/OCCATLiveCaption-0.1.33-macOS-x86_64.dmg) |
 
-[Windows SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.34/SHA256SUMS.txt) · [macOS SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/SHA256SUMS-macOS.txt) · [Releases](https://github.com/occat666/occat-live-caption-download/releases)
+[Windows SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.35/SHA256SUMS.txt) · [macOS SHA-256](https://github.com/occat666/occat-live-caption-download/releases/download/v0.1.33/SHA256SUMS-macOS.txt) · [Releases](https://github.com/occat666/occat-live-caption-download/releases)
 
 ## 画面例
 
@@ -26,8 +26,11 @@ Windows x64 向けの[公開テスト版 0.1.34](https://github.com/occat666/occ
 ## 主な機能
 
 - フローティング字幕とリアルタイム履歴を切り替え、過去の字幕の確認やコピーが可能。
-- 中国語（簡体字／繁体字）、英語、日本語、韓国語の表示と相互翻訳に対応。認識可能な言語はモデルによって異なります。
-- Windows 0.1.34 では画面表示と字幕の翻訳先にスペイン語を選べます。字幕履歴は録音セッションごとに確認できます。
+- Windows 版では、モデルに応じて最大 30 言語から認識言語を選べます。字幕の字形は言語別に指定でき、選択したフォントにない文字は別のフォントで補います。
+- 字幕の翻訳先は中国語（簡体字・繁体字）、英語、日本語、韓国語、スペイン語です。Windows 版は画面表示にもスペイン語を選べます。
+- Windows 0.1.35 はコンパクト表示が標準です。Ctrl+5 で「画面の外観」を開き、「レイアウト」の「コンパクト表示」をオフにすると元の配置に戻せます。
+- 「字幕履歴」では録音ごとに検索でき、TXT、Markdown、SRT、WebVTT 形式で書き出せます。
+- 無音時や声が小さいときに Whisper が無関係な字幕を一瞬表示する現象を軽減しました。文末の校正と音声の再認識は廃止しましたが、Qwen3-ASR-0.6B は引き続きメインの認識モデルとして選べます。
 - 原文と訳文のフォント、色、縁取り、影、背景を個別に調整。
 - 認識と翻訳は端末内で実行。モデルのダウンロードと更新確認には通信が必要で、モデルの取得完了後はオフラインで使用可能。
 
@@ -35,7 +38,7 @@ Windows x64 向けの[公開テスト版 0.1.34](https://github.com/occat666/occ
 
 1. Windows はインストーラーを実行するか、ZIP を完全に展開して `MaomaoLocalLiveCaptions.exe` を起動します。Windows のポータブル版は `C:\Apps` など、パスの短いフォルダーに展開してください。Mac は DMG 内のアプリを「アプリケーション」に移動します。
 2. 再生中の音声デバイスまたはマイクを選び、認識モデルをダウンロードします。既定の Whisper large-v3-turbo は約 1.6 GB です。別のモデルも選択できます。
-3. 翻訳を使う場合は M2M100 モデルをダウンロードまたはインポートし、翻訳先言語を選択して翻訳を有効にします。
+3. 翻訳を使う場合は M2M100 モデルをダウンロードまたはインポートし、翻訳を有効にしてから翻訳先言語を選択します。
 
 ### Windows 版の音声認識モデルの選び方
 
